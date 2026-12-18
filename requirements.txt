@@ -1,0 +1,24 @@
+# 動作確認した版に固定（Python 3.14 / Windows 11）。
+#
+# basic-pitch は Windows では TensorFlow（2.15 未満）を要求するが、TensorFlow は Python 3.14 に未対応のため、
+# 依存関係を取らずに別途インストールする。モデルは同梱の ONNX（onnxruntime）で動かす:
+#     pip install -r requirements.txt
+#     pip install --no-deps basic-pitch==0.4.0
+# （basic-pitch 0.4.0 は resampy<0.4.3 を宣言しているが、0.4.3 で動作を確認している）
+numpy==2.5.5
+scipy==1.18.1
+librosa==1.1.0
+resampy==0.4.3
+pretty_midi==0.2.11.post0
+mir_eval==0.8.2
+scikit-learn==1.10.0
+typing_extensions==4.16.0
+onnxruntime==1.32.0
+imageio-ffmpeg==0.8.2
+tkinterdnd2==0.7.0
+
+# ビルド用（build.bat / セットアップがこのファイルを使う。テスト用は requirements-dev.txt）
+pyinstaller
+
+# 任意: パート分離（重い。入れなくても本体は動く）
+# demucs
