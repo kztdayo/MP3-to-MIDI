@@ -8,6 +8,8 @@ GitHub:https://github.com/kztdayo/MP3-TO-MIDI
 
 <img width="803" height="1015" alt="image" src="https://github.com/user-attachments/assets/beef8e69-a7f5-4c36-9dae-3163a73ba404" />
 
+[![ダウンロード数](https://img.shields.io/github/downloads/kztdayo/MP3-TO-MIDI/total?label=Downloads)](https://github.com/kztdayo/MP3-TO-MIDI/releases)
+
 
 ## 機能
 
