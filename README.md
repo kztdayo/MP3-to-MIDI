@@ -3,7 +3,11 @@
 MP3（WAV・FLAC・OGGも可）を、機械学習モデル（Spotify の [basic-pitch](https://github.com/spotify/basic-pitch)）で **MIDI（.mid）** に変換する、Windows向けのデスクトップアプリです。耳コピの下書きとして、音符データ（和音を含む）を自動で起こします。変換はすべてローカルで行い、音声を外部へ送信しません。
 
 > 出力は「下書き」です。単音の楽器やピアノはかなり使えますが、楽器が重なるミックス音源は手直し前提です。
+
 GitHub:https://github.com/kztdayo/MP3-TO-MIDI
+
+<img width="803" height="1015" alt="image" src="https://github.com/user-attachments/assets/beef8e69-a7f5-4c36-9dae-3163a73ba404" />
+
 
 ## 機能
 
