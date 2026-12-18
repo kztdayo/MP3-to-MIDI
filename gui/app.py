@@ -10,6 +10,7 @@ import queue
 import subprocess
 import sys
 import threading
+import webbrowser
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
@@ -21,7 +22,7 @@ from gui.preview import PianoRoll
 from gui.settings_panel import SettingsPanel
 from i18n import LANGS, ui_scale
 from strings import error_text, tr
-from utils.appinfo import (AUDIO_EXTENSIONS, config_path, default_output_dir, log_dir, resource_path)
+from utils.appinfo import (AUDIO_EXTENSIONS, AUTHOR, AUTHOR_URL, config_path, default_output_dir, log_dir, resource_path)
 from utils.errors import ConvertError
 from utils.jsonstore import read_json, update_json
 from utils.logger import drain_gui_messages, set_level
@@ -100,6 +101,9 @@ class App(tk.Tk):
                                  command=lambda c=code: self.change_lang(c))
         menu.add_cascade(label=tr("menu_lang"), menu=lang)
         helpm = tk.Menu(menu, tearoff=False)
+        helpm.add_command(label=tr("menu_author", name=AUTHOR),
+                          command=lambda: webbrowser.open(AUTHOR_URL))
+        helpm.add_separator()
         helpm.add_command(label=tr("menu_open_log"), command=lambda: self._open_path(log_dir()))
         helpm.add_checkbutton(label=tr("menu_debug"), variable=self.var_debug, command=self._toggle_debug)
         menu.add_cascade(label=tr("menu_help"), menu=helpm)

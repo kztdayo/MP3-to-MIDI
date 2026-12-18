@@ -4,6 +4,8 @@ import sys
 
 APP_NAME = "MP3-TO-MIDI"
 APP_VERSION = "1.0.0"
+AUTHOR = "kzt"
+AUTHOR_URL = "https://github.com/kztdayo/MP3-TO-MIDI"
 
 # 変換元として受け付ける拡張子（設計書 F-01）
 AUDIO_EXTENSIONS = (".mp3", ".wav", ".flac", ".ogg")
